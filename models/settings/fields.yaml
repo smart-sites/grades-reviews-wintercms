@@ -1,0 +1,8 @@
+fields:
+    widget_code:
+        label: Default widget code
+        type: textarea
+        size: small
+        placeholder: '<div data-grades-widget="carousel" data-key="..."></div>'
+        commentAbove: 'In Grades.com, open Review Widgets (https://my.grades.com/review-widgets), choose a design and copy its code here. Only the widget settings are used, never scripts.'
+        comment: 'Shown by the Grades.com Reviews component and by {{ grades_widget()|raw }} when no other code is given.'

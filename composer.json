@@ -1,0 +1,28 @@
+{
+    "name": "gradescom/wn-gradesreviews-plugin",
+    "description": "Winter CMS plugin that shows your Google reviews and reviews from other sites with a Grades.com review widget: a settings page, a page component and a Twig function.",
+    "type": "winter-plugin",
+    "keywords": ["winter", "wintercms", "winter cms", "winter-plugin", "grades.com", "reviews", "google reviews", "review widget", "testimonials", "ratings"],
+    "homepage": "https://www.grades.com/integrations",
+    "license": "MIT",
+    "authors": [
+        {"name": "Grades.com", "email": "support@grades.com", "homepage": "https://www.grades.com"}
+    ],
+    "support": {
+        "email": "support@grades.com",
+        "issues": "https://github.com/smart-sites/grades-reviews-wintercms/issues",
+        "source": "https://github.com/smart-sites/grades-reviews-wintercms"
+    },
+    "require": {
+        "php": "^8.0",
+        "ext-dom": "*",
+        "composer/installers": "^1.0 || ^2.0"
+    },
+    "extra": {
+        "installer-name": "gradesreviews"
+    },
+    "config": {
+        "allow-plugins": {"composer/installers": true}
+    },
+    "minimum-stability": "stable"
+}
